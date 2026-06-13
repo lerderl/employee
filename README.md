@@ -311,6 +311,26 @@ Standard response format:
 
 ---
 
+---
+# Docker Commands
+
+# Build
+docker compose build
+
+# Start
+docker compose up
+
+# Stop
+docker compose down
+
+# View logs
+docker compose logs -f
+
+# Rebuild
+docker compose up --build
+
+---
+
 # 👨‍💻 Author
 
 Name: Joseph Olukunle

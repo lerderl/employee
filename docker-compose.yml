@@ -1,0 +1,19 @@
+services:
+  employee-api:
+    build: .
+
+    ports:
+      - "8080:8080"
+
+    volumes:
+      - employee-data:/data
+
+    environment:
+      MAIL_USERNAME: ${MAIL_USERNAME}
+      MAIL_PASSWORD: ${MAIL_PASSWORD}
+
+    env_file:
+      - .env
+
+volumes:
+  employee-data:
